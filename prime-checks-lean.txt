@@ -1,0 +1,9 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Commit 6caaee842e9495688c1567e78c0e68dbb96942aa
+SHA-256 160af7f9b3e9f716b2ec1cab2a33042a3ba46a40758b1949babd1f0a7e5179e0  PrimeChecks.lean
+
+$ lean -DwarningAsError=true PrimeChecks.lean
+'PrimeChecks.normalized_mask_checks' depends on axioms: [propext]
+'PrimeChecks.incidence_checks' depends on axioms: [propext]
+
+Exit 0. Both public theorem declarations checked.

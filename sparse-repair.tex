@@ -1,0 +1,94 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,top=23mm,bottom=23mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,hyperref}
+\hypersetup{hidelinks,pdftitle={When are two erased columns simultaneously cheapest to repair?},pdfauthor={Anonymous human contributor and Codex}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\pagestyle{myheadings}\markright{\small Minimum-weight cyclic filters for three erasures}
+\newcommand{\F}{\mathbb F_2}\newcommand{\Z}{\mathbb Z}
+\newcommand{\wt}{\operatorname{wt}}\newcommand{\ee}{\hfill\(\square\)}
+\newcommand{\claim}[2]{\par\smallskip\textbf{#1.} \textit{#2}\par}
+\begin{document}\thispagestyle{plain}
+{\small Research preprint \hfill 12 December 2026}\par\medskip
+{\LARGE\bfseries\raggedright When are two erased columns\\simultaneously cheapest to repair?\par}
+{\large Direct cyclic filters beyond seven cells\par}
+\smallskip
+{\small Anonymous human contributor and Codex. Contribution statement on the last page.}
+
+\medskip\textbf{Abstract.} In direct interpolation for three erasures on an odd cyclic array, recovering a target from its numerator uses the inverse of two differences. We count the cyclic shifts in that inverse filter. Over \(n\ge5\) lanes the smallest possible count is \(k=\lceil(n-1)/4\rceil\). We give a divisor test for attaining it and use that test to classify simultaneous optima. For every odd \(n\ge11\), two targets attain the minimum exactly when the three sites form an arithmetic progression with invertible step. For prime lengths \(p\ge11\), the fraction of triples with two optimal targets is \(3/(p-2)\). The only primes \(p\ge5\) for which every triple has even one optimal target are \(5,7,11,17,23\). The proof links a classical cyclic factorization problem to the choice of which storage columns to recover first. Independent polynomial and physical-lane computations test the classification.
+
+\section{The storage problem}
+Take \(n\ge5\) odd. A storage column consists of \(n\) binary lanes of even parity. Write \(z\) for cyclic shift, \(A=\F[z]/(z^n-1)\), and \(J=1+z+\cdots+z^{n-1}\). The even columns form the ideal \(E=(1+z)A\). Two \(n\)-bit masks act identically on \(E\) precisely when they differ by \(0\) or \(J\): testing the generator \(1+z\) and cancelling in \(\F[z]\) gives this assertion. Thus the operator ring is \(R=\F[z]/(J)\). The cost of a direct filter is the smaller Hamming weight of its two masks. A tap is one shifted input to an output lane. Implementations can share work across lanes.
+
+In the cyclic Blaum--Roth representation the missing sites \(u,v,w\) satisfy three syndrome equations with coefficients \(1,z^j,z^{2j}\) at site \(j\)~\cite{br,zhou}. To recover \(u\) by elimination one must invert \((z^u+z^v)(z^u+z^w)\). Removing a rotation gives
+\[
+       P_{a,b}=(1+z^a)(1+z^b),\qquad a=v-u,\quad b=w-u \pmod n .
+\]
+The binomial \(1+z^a\) acts invertibly on \(E\) exactly when \(\gcd(a,n)=1\). Indeed \(\gcd(z^a-1,z^n-1)=z^{\gcd(a,n)}-1\), and \(J(1)=1\). We call such a residue a \emph{unit gap}. All distinct sites have unit gaps at prime length. At composite length a claim about a single target requires its two gaps to be units. Unique reconstruction of all three columns requires all three pairwise gaps to be units, by the Vandermonde determinant.
+
+The motivating seven-cell shtuka has a simple companion form. On two channels over \(K=\mathbb F_4\), let \(\sigma\) square coefficients and fix \(z\). The update
+\[
+   T(x,y)=\big(\sigma y,(1+z)\sigma x\big)
+\]
+satisfies \(T^2=(1+z)I\). Its matrix has a simple zero at \(z=1\) and a simple pole at infinity, the two legs of the classical function-field shtuka. On a periodic array \(1+z\) adds each channel to its own left neighbour, the scalar Rule 60 update. Its periodicity on even states at Mersenne lengths is established~\cite{rule60}. At seven a two-tap formula for two of the targets works for all 35 erasure triples. The question here is which part of that phenomenon survives at larger lengths.
+
+\newpage
+\section{The least possible filter and a test for equality}
+\claim{Theorem 1}{Put \(k=\lceil(n-1)/4\rceil\), so \(n=4k+1\) or \(4k-1\). For distinct unit gaps \(a,b\), let \(q\) be the least absolute residue of \(b(2a)^{-1}\) modulo \(n\), taken positive. The minimum weight of a mask for \(P_{a,b}^{-1}\) is at least \(k\). It equals \(k\) if and only if \(q\) divides \(k\).}
+\textit{Proof.}
+Let \(M\) be any inverse mask. In \(A\) the product \(P_{a,b}M\) must be \(1\) or \(1+J\). Its value at \(z=1\) is zero, so it is \(1+J\). This has \(n-1\) nonzero coefficients. Before cancellations the product contains at most \(4\wt(M)\) terms.
+
+Write \(G=(1+z^b)M\) in \(A\). It is the unique even-weight solution of
+\((1+z^a)G=1+J\). Along the cycle \(0,a,\ldots,(n-1)a\) the coefficients toggle at every position except zero. The two solutions are the odd and the even positions in that list. The even-weight solution has size \(2k\) in either case. In coordinates of stride \(2a\), its support is therefore a translate of the interval \(I=\{0,\ldots,2k-1\}\).
+
+If \(\wt(M)=k\), its \(k\) pairs \(\{s,s+b\}\) cover the \(2k\) sites of \(G\) disjointly. Conversely, a perfect matching of \(I\) by such pairs constructs \(M\): orient each edge in the \(+b\) direction, and use its origin as a tap. In the interval coordinates every edge has ordinary length \(q\), since \(n-q\ge2k\) prevents wraparound. The vertices in each residue class modulo \(q\) form a path. These paths all have even size exactly when \(q\mid k\). Indeed their lengths are \(\lfloor 2k/q\rfloor\) and \(\lceil 2k/q\rceil\), both present if the division has remainder. If the division is exact, the common length must be even. Pairing successive vertices on each even path constructs the desired mask. \ee
+
+The bound is attained at every odd length: take \(b=2a\), so \(q=1\). At a fixed target there are exactly \(\varphi(n)\tau(k)\) unordered distinct unit-gap pairs attaining it, where \(\varphi\) is Euler's totient and \(\tau\) counts positive divisors. For each of \(\varphi(n)\) ordered choices of \(a\), there are \(2\tau(k)\) choices \(b=\pm2ad\), \(d\mid k\). These are units because \(\gcd(k,n)=1\). They are distinct and exclude \(a\), since \(|2^{-1}|_n=(n-1)/2>k\). Dividing by two forgets the order.
+
+\textbf{A worked choice at 13 lanes.} Here \(k=3\). For gaps \(1,2\), the filter \(z(1+z^4+z^8)\) works: multiplication by \((1+z)(1+z^2)\) gives \(z+\cdots+z^{12}=J+1\). For gaps \(1,3\), the balanced residue of \(3/2\) modulo 13 has absolute value 5. Every inverse of the latter denominator needs more than three taps.
+
+\textbf{Relation to prior factorization results.} At equality the four translates of the mask give a near-factorization when \(n=4k+1\). When \(n=4k-1\), the intermediate interval and its translate by \(a\) cover the cycle with exactly one double cover. The latter statement follows directly from the alternating support of \(G\): the two translates meet at zero. Four-element near-factors and small one-overlapped cyclic factorizations have been classified~\cite{bacso,kash,sakuma}. Theorem~1 gives an elementary proof in the coordinates of the decoder. The simultaneous-target statement below uses the relation among the three denominators of a single erasure pattern.
+
+\newpage
+\section{Which triples have two optimal targets?}
+\claim{Theorem 2}{At odd length \(n\ge11\), two targets attain the \(k\)-tap bound if and only if the three missing sites are \(\{x-d,x,x+d\}\) with \(\gcd(d,n)=1\). The two optimal targets are the endpoints.}
+\textit{Proof.}
+If two targets are optimal, their mutual gap is a unit. An affine change of coordinates places them at \(0\) and \(1\), and the third at \(t\). By Theorem~1 both \(t\) and \(1-t\) belong to \(\{\pm2d:d\mid k\}\) modulo \(n\). Choose representatives \(2D,2H\) with \(|D|,|H|\) positive divisors of \(k\). Then \(2(D+H)\equiv1\pmod n\), and \(|2(D+H)|\le4k\). The integer on the left is even, so the only possible values of \(D+H\) are \((1+n)/2\) or \((1-n)/2\).
+
+For \(n=4k+1\), only \(-2k\) is in range. Its representation forces \(D=H=-k\). For \(n=4k-1\) the options are \(2k\) and \(-(2k-1)\). The second would need absolute values \(k,k-1\), impossible since \(k\ge3\) and \(k-1\) does not divide \(k\). The first forces \(D=H=k\). Hence \(t=1-t\) modulo \(n\), making \(t\) the midpoint.
+
+Conversely, at each endpoint of such a progression the gaps are \(d,2d\) up to joint sign. Theorem~1 applies with \(q=1\). At its centre the denominator is a rotation of \(1+z^{2d}\). The alternating-mask calculation from Theorem~1 gives minimum weight \((n-1)/2>k\). \ee
+
+\claim{Corollary 3}{For prime \(p\ge11\), let \(N_j\) count unordered triples with exactly \(j\) targets attaining \(k\). Then}
+\[
+ N_2=\frac{p(p-1)}2,\quad N_1=p(p-1)(\tau(k)-1),\quad
+ N_0=\binom p3-N_1-N_2,\quad N_3=0.
+\]
+\textit{Proof.} A unit-step progression has a unique midpoint: two midpoints would imply \(3d=0\) for a unit step. Counting midpoints and unsigned steps gives \(N_2\). Theorem~2 gives \(N_3=0\). Summing the fixed-target count in Theorem~1 over all sites gives \(N_1+2N_2=p(p-1)\tau(k)\). \ee
+
+The fraction with two optimal targets is consequently \(3/(p-2)\). Every triple has at least one precisely when \(p+1=6\tau(k)\). Since \(4k\le p+1\) and \(\tau(k)\le2\sqrt k\), this forces \(k\le9\). Testing the primes from 11 to 37 leaves \(11,17,23\). At \(p=5\) every triple is a progression and both endpoints are optimal. At \(p=7\) the only nonoptimal target is a midpoint: the four good ratios \(\{\pm2,\pm4\}\) leave only \(-1\) among the five possible ratios. A triple has at most one midpoint. Thus the full prime list with at least one optimum is \(5,7,11,17,23\); only \(5,7\) guarantee two. The number of taps in a direct filter measures a different cost from total XOR gates, hardware depth or elapsed time.
+
+\textbf{More than three erasures.} For a product of \(s\ge1\) differences, the same support argument gives \(2^s\wt(M)\ge n-1\). This explains how a two-tap inverse can reappear at larger lengths when more columns are erased. For \(n=2^m-1\), \(m\ge3\), take one target with \(m-1\) gaps \(1,2,\ldots,2^{m-2}\). The remaining binomial \(1+z^{2^{m-1}}\) completes the product to \(\sum_{i=0}^{2^m-1}z^i=J+1\) in \(A\). Thus a two-tap inverse exists and is minimal by the bound. This is a statement about one target. On a composite ring the differences between the other targets may be nonunits.
+
+\newpage
+\section{Tests and scope}
+The conventional oracle in \texttt{census.py} uses polynomial extended Euclid in \(\F[z]/(J)\). It checks both complementary physical masks against the raw cyclic product \(J+1\). At the 126 odd lengths from 5 through 255 it tested 16,254 normalized gap ratios, of which 3,026 were noninvertible. The two physical representatives passed 26,456 product checks. Normalizing the first gap to one loses no unit-gap case. At every prime from 5 through 127 the oracle evaluated all affine types and expanded their counts, representing 2,069,627 unordered triples.
+
+\begin{center}\begin{tabular}{@{}rrrrrr@{}}\toprule
+Lanes & Minimum taps & No optimal target & One & Two & Three\\\midrule
+5&1&0&0&10&0\\7&2&0&0&21&14\\11&3&0&110&55&0\\13&3&52&156&78&0\\
+17&4&0&544&136&0\\23&6&0&1,518&253&0\\31&8&1,240&2,790&465&0\\
+127&32&245,364&80,010&8,001&0\\\bottomrule\end{tabular}\end{center}
+
+An independent physical-lane program enumerated all masks for 295 distinct unit-gap pairs across odd lengths 5 through 17, covering 17,288,768 pair-and-mask combinations. It checked both complementary inverse masks on a basis of even columns and recorded their minimum weight. These computations measure the algebraic filter cost. Beyond seven lanes we did not measure processor speed or full decoder circuits.
+
+\textbf{Verification and authorship.} Lean 4.19.0 checks the support lower bound for arbitrary lists of differences and the signed-divisor arithmetic in the proof of Theorem~2. The finite Lean checks also reproduce all ten prime census rows from 5 through 37. The interval matching argument and the all-prime counting argument are written proofs. The human contributor posed the research question and requested practical comparisons. Codex and additional AI agents developed the proofs, wrote the manuscript and software, and conducted internal reviews, including the independent Euclidean and physical-lane checks. The work establishes no historical priority for the coding census.
+
+\begin{thebibliography}{9}\small\setlength{\itemsep}{1pt}
+\bibitem{br} M. Blaum and R. M. Roth. New array codes for multiple phased burst correction. \emph{IEEE Trans.\ Inf.\ Theory} 39 (1993), 66--77. \href{https://doi.org/10.1109/18.179343}{DOI}.
+\bibitem{zhou} W. Zhou and H. Hou. Three efficient all-erasure decoding methods for Blaum--Roth codes. \emph{Entropy} 24 (2022), 1499. \href{https://doi.org/10.3390/e24101499}{DOI}.
+\bibitem{rule60} J. Carmona-P\'irez, A. J. Peguero, V. Dunjko, M. Olshanii and J. Ruhl. Finding ground states of a square Newman--Moore lattice with sides equal to a Mersenne number using the Rule 60 cellular automaton. 2025. \href{https://doi.org/10.1080/17445760.2025.2531060}{DOI}.
+\bibitem{bacso} G. Bacs\'o, E. Boros, V. Gurvich, F. Maffray and M. Preissmann. On minimal imperfect graphs with circular symmetry. \emph{J.\ Graph Theory} 29 (1998), 209--225, Prop.~2.2.
+\bibitem{kash} K. Kashiwabara and T. Sakuma. Grinstead's conjecture is true for graphs with a small clique number. \emph{Discrete Math.} 306 (2006), 2572--2581. \href{https://doi.org/10.1016/j.disc.2005.12.040}{DOI}.
+\bibitem{sakuma} T. Sakuma and H. Shinohara. On circulant thin Lehman matrices. \emph{J.\ Algebraic Combin.} 40 (2014), 939--959, Thm.~4.10. \href{https://doi.org/10.1007/s10801-014-0514-9}{DOI}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,221 @@
+{
+  "primitive": "even x satisfying x_i XOR x_(i-d) = y_i on seven lanes",
+  "distances": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "published_division": {
+    "source": "https://www.mdpi.com/1099-4300/24/10/1499",
+    "section": "2.2, Lemma 2",
+    "two_input_lane_xors": 8,
+    "serial_depth_as_written": 8
+  },
+  "metric": "two-input XOR of full lanes, free fixed wiring/fanout, all seven even-parity inputs available and all seven even-parity outputs required",
+  "minimum_gates_proof": "Seven distinct desired forms have minimum support three on the parity subspace. Thus the first XOR of two input lanes is an intermediate, in addition to seven output gates.",
+  "depth_certificate": "With eight gates the sole intermediate is a first-level pair. With depth two all useful intermediates are first-level pairs. Exhaustively try those subsets, closing on all target gates up to the tested depth. Depth one is impossible by target support.",
+  "rejected_auxiliary_pair_subsets": {
+    "depth_3_with_8_gates": 22,
+    "depth_2_with_10_or_fewer_gates": 1562
+  },
+  "pareto_circuits_in_unit_stride_coordinates": {
+    "8_xor_depth_4": [
+      [
+        "u02",
+        "y0",
+        "y2",
+        1
+      ],
+      [
+        "x5",
+        "y4",
+        "u02",
+        2
+      ],
+      [
+        "x3",
+        "y5",
+        "u02",
+        2
+      ],
+      [
+        "x2",
+        "y3",
+        "x3",
+        3
+      ],
+      [
+        "x4",
+        "y4",
+        "x3",
+        3
+      ],
+      [
+        "x6",
+        "y6",
+        "x5",
+        3
+      ],
+      [
+        "x0",
+        "y0",
+        "x6",
+        4
+      ],
+      [
+        "x1",
+        "y2",
+        "x2",
+        4
+      ]
+    ],
+    "9_xor_depth_3": [
+      [
+        "u02",
+        "y0",
+        "y2",
+        1
+      ],
+      [
+        "u03",
+        "y0",
+        "y3",
+        1
+      ],
+      [
+        "x5",
+        "y4",
+        "u02",
+        2
+      ],
+      [
+        "x3",
+        "y5",
+        "u02",
+        2
+      ],
+      [
+        "x1",
+        "y5",
+        "u03",
+        2
+      ],
+      [
+        "x0",
+        "y1",
+        "x1",
+        3
+      ],
+      [
+        "x2",
+        "y2",
+        "x1",
+        3
+      ],
+      [
+        "x4",
+        "y4",
+        "x3",
+        3
+      ],
+      [
+        "x6",
+        "y6",
+        "x5",
+        3
+      ]
+    ],
+    "11_xor_depth_2": [
+      [
+        "u01",
+        "y0",
+        "y1",
+        1
+      ],
+      [
+        "u02",
+        "y0",
+        "y2",
+        1
+      ],
+      [
+        "u13",
+        "y1",
+        "y3",
+        1
+      ],
+      [
+        "u35",
+        "y3",
+        "y5",
+        1
+      ],
+      [
+        "x1",
+        "y0",
+        "u35",
+        2
+      ],
+      [
+        "x6",
+        "y1",
+        "u35",
+        2
+      ],
+      [
+        "x5",
+        "y4",
+        "u02",
+        2
+      ],
+      [
+        "x3",
+        "y5",
+        "u02",
+        2
+      ],
+      [
+        "x4",
+        "y6",
+        "u13",
+        2
+      ],
+      [
+        "x0",
+        "u01",
+        "u35",
+        2
+      ],
+      [
+        "x2",
+        "u02",
+        "u35",
+        2
+      ]
+    ]
+  },
+  "literal_T12": "Each tick squares both GF(4) components then adds B times the previous squared cell, B=[[alpha,1],[1,alpha^2]]. Twelve ticks implement the inverse; no scalar XOR-count inference for these raw ticks.",
+  "correctness": {
+    "solvers": [
+      "literal_T12",
+      "published_Lemma_2",
+      "8_xor_depth_4",
+      "9_xor_depth_3",
+      "11_xor_depth_2"
+    ],
+    "even_scalar_words": 64,
+    "physical_bit_planes": 4,
+    "all_strides_plane_tests_per_solver": 1536,
+    "seed": 20261212,
+    "random_stripes": 32,
+    "word_bits_per_lane": 32,
+    "data_columns": 7,
+    "parity_columns": 2,
+    "two_data_erasure_patterns_per_stripe": 21,
+    "all_two_column_patterns_per_stripe": 36,
+    "full_stripe_recoveries_per_solver": 1152
+  }
+}

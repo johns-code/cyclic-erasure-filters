@@ -1,0 +1,10 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Commit 6caaee842e9495688c1567e78c0e68dbb96942aa
+SHA-256 de022defd37ecaa55e80dfdc41694d69e5e0f025e84bcdb7bfbe614c0071ae1c  Incidence.lean
+
+$ lean -DwarningAsError=true Incidence.lean
+'SharpIncidence.divisor_gap' depends on axioms: [propext, Quot.sound]
+'SharpIncidence.signed_divisor_incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpIncidence.common_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Exit 0. All three public theorem declarations checked.

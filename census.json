@@ -1,0 +1,404 @@
+{
+  "oracle": "Extended Euclid in F_2[z] modulo Q_n=1+z+...+z^(n-1). Both length-n inverse representatives were checked by physical cyclic convolution against Q_n+1.",
+  "normalization": "The first gap is the unit 1. The second gap b runs from 1 through n-1, including repeated gap 1 as an operator check. Nonunit b has no inverse. Actual three-site erasures exclude b=1.",
+  "lengths": {
+    "first_odd_n": 5,
+    "last_odd_n": 255,
+    "count": 126
+  },
+  "operator_checks": {
+    "normalized_ratios": 16254,
+    "unit_ratios": 13228,
+    "nonunit_ratios_rejected": 3026,
+    "unit_ratios_attaining_support_bound": 1104,
+    "physical_products_checked": 26456
+  },
+  "prime_census_method": "Each affine class (0,1,t) is tested at all three targets with the Euclidean weights. Counts are expanded by p(p-1)/6 to represent unordered triples.",
+  "prime_rows": [
+    {
+      "prime": 5,
+      "minimum_taps": 1,
+      "unordered_triples": 10,
+      "triples_by_number_of_optimal_targets_0_to_3": [
+        0,
+        0,
+        10,
+        0
+      ],
+      "optimal_target_choices": 20,
+      "total_target_choices": 30
+    },
+    {
+      "prime": 7,
+      "minimum_taps": 2,
+      "unordered_triples": 35,
+      "triples_by_number_of_optimal_targets_0_to_3": [
+        0,
+        0,
+        21,
+        14
+      ],
+      "optimal_target_choices": 84,
+      "total_target_choices": 105
+    },
+    {
+      "prime": 11,
+      "minimum_taps": 3,
+      "unordered_triples": 165,
+      "triples_by_number_of_optimal_targets_0_to_3": [
+        0,
+        110,
+        55,
+        0
+      ],
+      "optimal_target_choices": 220,
+      "total_target_choices": 495
+    },
+    {
+      "prime": 13,
+      "minimum_taps": 3,
+      "unordered_triples": 286,
+      "triples_by_number_of_optimal_targets_0_to_3": [
+        52,
+        156,
+        78,
+        0
+      ],
+      "optimal_target_choices": 312,
+      "total_target_choices": 858
+    },
+    {
+      "prime": 17,
+      "minimum_taps": 4,
+      "unordered_triples": 680,
+      "triples_by_number_of_optimal_targets_0_to_3": [
+        0,
+        544,
+        136,
+        0
+      ],
+      "optimal_target_choices": 816,
+      "total_target_choices": 2040
+    },
+    {
+      "prime": 19,
+      "minimum_taps": 5,
+      "unordered_triples": 969,
+      "triples_by_number_of_optimal_targets_0_to_3": [
+        456,
+        342,
+        171,
+        0
+      ],
+      "optimal_target_choices": 684,
+      "total_target_choices": 2907
+    },
+    {
+      "prime": 23,
+      "minimum_taps": 6,
+      "unordered_triples": 1771,
+      "triples_by_number_of_optimal_targets_0_to_3": [
+        0,
+        1518,
+        253,
+        0
+      ],
+      "optimal_target_choices": 2024,
+      "total_target_choices": 5313
+    },
+    {
+      "prime": 29,
+      "minimum_taps": 7,
+      "unordered_triples": 3654,
+      "triples_by_number_of_optimal_targets_0_to_3": [
+        2436,
+        812,
+        406,
+        0
+      ],
+      "optimal_target_choices": 1624,
+      "total_target_choices": 10962
+    },
+    {
+      "prime": 31,
+      "minimum_taps": 8,
+      "unordered_triples": 4495,
+      "triples_by_number_of_optimal_targets_0_to_3": [
+        1240,
+        2790,
+        465,
+        0
+      ],
+      "optimal_target_choices": 3720,
+      "total_target_choices": 13485
+    },
+    {
+      "prime": 37,
+      "minimum_taps": 9,
+      "unordered_triples": 7770,
+      "triples_by_number_of_optimal_targets_0_to_3": [
+        4440,
+        2664,
+        666,
+        0
+      ],
+      "optimal_target_choices": 3996,
+      "total_target_choices": 23310
+    },
+    {
+      "prime": 41,
+      "minimum_taps": 10,
+      "unordered_triples": 10660,
+      "triples_by_number_of_optimal_targets_0_to_3": [
+        4920,
+        4920,
+        820,
+        0
+      ],
+      "optimal_target_choices": 6560,
+      "total_target_choices": 31980
+    },
+    {
+      "prime": 43,
+      "minimum_taps": 11,
+      "unordered_triples": 12341,
+      "triples_by_number_of_optimal_targets_0_to_3": [
+        9632,
+        1806,
+        903,
+        0
+      ],
+      "optimal_target_choices": 3612,
+      "total_target_choices": 37023
+    },
+    {
+      "prime": 47,
+      "minimum_taps": 12,
+      "unordered_triples": 16215,
+      "triples_by_number_of_optimal_targets_0_to_3": [
+        4324,
+        10810,
+        1081,
+        0
+      ],
+      "optimal_target_choices": 12972,
+      "total_target_choices": 48645
+    },
+    {
+      "prime": 53,
+      "minimum_taps": 13,
+      "unordered_triples": 23426,
+      "triples_by_number_of_optimal_targets_0_to_3": [
+        19292,
+        2756,
+        1378,
+        0
+      ],
+      "optimal_target_choices": 5512,
+      "total_target_choices": 70278
+    },
+    {
+      "prime": 59,
+      "minimum_taps": 15,
+      "unordered_triples": 32509,
+      "triples_by_number_of_optimal_targets_0_to_3": [
+        20532,
+        10266,
+        1711,
+        0
+      ],
+      "optimal_target_choices": 13688,
+      "total_target_choices": 97527
+    },
+    {
+      "prime": 61,
+      "minimum_taps": 15,
+      "unordered_triples": 35990,
+      "triples_by_number_of_optimal_targets_0_to_3": [
+        23180,
+        10980,
+        1830,
+        0
+      ],
+      "optimal_target_choices": 14640,
+      "total_target_choices": 107970
+    },
+    {
+      "prime": 67,
+      "minimum_taps": 17,
+      "unordered_triples": 47905,
+      "triples_by_number_of_optimal_targets_0_to_3": [
+        41272,
+        4422,
+        2211,
+        0
+      ],
+      "optimal_target_choices": 8844,
+      "total_target_choices": 143715
+    },
+    {
+      "prime": 71,
+      "minimum_taps": 18,
+      "unordered_triples": 57155,
+      "triples_by_number_of_optimal_targets_0_to_3": [
+        29820,
+        24850,
+        2485,
+        0
+      ],
+      "optimal_target_choices": 29820,
+      "total_target_choices": 171465
+    },
+    {
+      "prime": 73,
+      "minimum_taps": 18,
+      "unordered_triples": 62196,
+      "triples_by_number_of_optimal_targets_0_to_3": [
+        33288,
+        26280,
+        2628,
+        0
+      ],
+      "optimal_target_choices": 31536,
+      "total_target_choices": 186588
+    },
+    {
+      "prime": 79,
+      "minimum_taps": 20,
+      "unordered_triples": 79079,
+      "triples_by_number_of_optimal_targets_0_to_3": [
+        45188,
+        30810,
+        3081,
+        0
+      ],
+      "optimal_target_choices": 36972,
+      "total_target_choices": 237237
+    },
+    {
+      "prime": 83,
+      "minimum_taps": 21,
+      "unordered_triples": 91881,
+      "triples_by_number_of_optimal_targets_0_to_3": [
+        68060,
+        20418,
+        3403,
+        0
+      ],
+      "optimal_target_choices": 27224,
+      "total_target_choices": 275643
+    },
+    {
+      "prime": 89,
+      "minimum_taps": 22,
+      "unordered_triples": 113564,
+      "triples_by_number_of_optimal_targets_0_to_3": [
+        86152,
+        23496,
+        3916,
+        0
+      ],
+      "optimal_target_choices": 31328,
+      "total_target_choices": 340692
+    },
+    {
+      "prime": 97,
+      "minimum_taps": 24,
+      "unordered_triples": 147440,
+      "triples_by_number_of_optimal_targets_0_to_3": [
+        77600,
+        65184,
+        4656,
+        0
+      ],
+      "optimal_target_choices": 74496,
+      "total_target_choices": 442320
+    },
+    {
+      "prime": 101,
+      "minimum_taps": 25,
+      "unordered_triples": 166650,
+      "triples_by_number_of_optimal_targets_0_to_3": [
+        141400,
+        20200,
+        5050,
+        0
+      ],
+      "optimal_target_choices": 30300,
+      "total_target_choices": 499950
+    },
+    {
+      "prime": 103,
+      "minimum_taps": 26,
+      "unordered_triples": 176851,
+      "triples_by_number_of_optimal_targets_0_to_3": [
+        140080,
+        31518,
+        5253,
+        0
+      ],
+      "optimal_target_choices": 42024,
+      "total_target_choices": 530553
+    },
+    {
+      "prime": 107,
+      "minimum_taps": 27,
+      "unordered_triples": 198485,
+      "triples_by_number_of_optimal_targets_0_to_3": [
+        158788,
+        34026,
+        5671,
+        0
+      ],
+      "optimal_target_choices": 45368,
+      "total_target_choices": 595455
+    },
+    {
+      "prime": 109,
+      "minimum_taps": 27,
+      "unordered_triples": 209934,
+      "triples_by_number_of_optimal_targets_0_to_3": [
+        168732,
+        35316,
+        5886,
+        0
+      ],
+      "optimal_target_choices": 47088,
+      "total_target_choices": 629802
+    },
+    {
+      "prime": 113,
+      "minimum_taps": 28,
+      "unordered_triples": 234136,
+      "triples_by_number_of_optimal_targets_0_to_3": [
+        164528,
+        63280,
+        6328,
+        0
+      ],
+      "optimal_target_choices": 75936,
+      "total_target_choices": 702408
+    },
+    {
+      "prime": 127,
+      "minimum_taps": 32,
+      "unordered_triples": 333375,
+      "triples_by_number_of_optimal_targets_0_to_3": [
+        245364,
+        80010,
+        8001,
+        0
+      ],
+      "optimal_target_choices": 96012,
+      "total_target_choices": 1000125
+    }
+  ],
+  "unordered_prime_triples_represented": 2069627,
+  "primes_with_at_least_one_optimal_target_in_every_triple": [
+    5,
+    7,
+    11,
+    17,
+    23
+  ]
+}

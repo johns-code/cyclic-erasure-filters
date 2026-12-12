@@ -1,0 +1,41 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Commit 6caaee842e9495688c1567e78c0e68dbb96942aa
+
+SevenCell.lean   SHA-256 0a5c7add3fa2c1b4e6cf9025a3afa3353ee7c6fb9713b7a1b6f235bfab9f66c0
+'SevenCell.basis_inverse' depends on axioms: [propext]
+'SevenCell.companion_conjugacy' depends on axioms: [propext]
+'SevenCell.local_two' depends on axioms: [propext]
+'SevenCell.two_ticks' depends on axioms: [propext, Quot.sound]
+'SevenCell.even_ticks' depends on axioms: [propext, Quot.sound]
+'SevenCell.difference_even' depends on axioms: [propext, Quot.sound]
+'SevenCell.seven_difference_period' depends on axioms: [propext, Quot.sound]
+'SevenCell.fourteen_ticks' depends on axioms: [propext, Quot.sound]
+'SevenCell.twelve_ticks_three_taps' depends on axioms: [propext, Quot.sound]
+'SevenCell.twelve_ticks_inverse' depends on axioms: [propext, Quot.sound]
+'SevenCell.two_tick_image' depends on axioms: [propext, Quot.sound]
+'SevenCell.payload_roundtrip' depends on axioms: [propext]
+'SevenCell.append_even' depends on axioms: [propext]
+'SevenCell.parity_roundtrip' depends on axioms: [propext, Quot.sound]
+'SevenCell.sixteen_ticks_zero' depends on axioms: [propext, Quot.sound]
+'SevenCell.fifteen_ticks_witness' depends on axioms: [propext, Quot.sound]
+
+Projections.lean   SHA-256 bf4f0935cc47bafd3d13afdbe928cf2c419d75bca67e21eae43a979deebcda69
+'SevenCellProjections.field_laws' depends on axioms: [propext]
+'SevenCellProjections.companion_basis' depends on axioms: [propext]
+'SevenCellProjections.enumeration_complete' depends on axioms: [propext, Quot.sound]
+'SevenCellProjections.projector_census' depends on axioms: [propext]
+'SevenCellProjections.ordinary_similarity' depends on axioms: [propext]
+'SevenCellProjections.determinant_coefficients' depends on axioms: [propext]
+'SevenCellProjections.scalar_square_classification' depends on axioms: [propext]
+'SevenCellProjections.complementary_census' depends on axioms: [propext]
+
+Repair.lean   SHA-256 87eddc4e7420040acad83d14dfac5413355366dabdf1290727e4574dddd48f05
+'SevenCellRepair.order_is_permutation' depends on axioms: [propext]
+'SevenCellRepair.selected_are_two_tap' does not depend on any axioms
+'SevenCellRepair.inverse_is_correct' depends on axioms: [propext]
+'SevenCellRepair.physical_inverse' depends on axioms: [propext]
+'SevenCellRepair.repair_matrix_identity' depends on axioms: [propext]
+'SevenCellRepair.erasure_census' depends on axioms: [propext]
+'SevenCellRepair.recover_payload' depends on axioms: [propext, Quot.sound]
+
+PASS. Checked 3 sources and audited 31 public theorems.

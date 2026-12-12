@@ -1,0 +1,56 @@
+{
+  "node": "v24.13.0",
+  "cpu": "Intel(R) Core(TM) Ultra 7 155U",
+  "os": "win32 10.0.26300",
+  "seed": 2654445901,
+  "stripes_per_pattern": 32768,
+  "erasure_patterns": 35,
+  "verified_rebuilds_per_method": 1146880,
+  "units": "nanoseconds per repair of three seven-bit columns from four survivors in RAM",
+  "scope": "one expanded seven-lane column per input byte, three results packed per Uint32; all patterns, warm data and offline plan creation; excludes storage I/O",
+  "arithmetic": "the seven-cell simplification and independently reduced conventional binomials emit the same arithmetic loop",
+  "direct_table_bytes_per_pattern": 1024,
+  "rounds": 15,
+  "batches_per_round": 4,
+  "samples": {
+    "compiled": [
+      5.881914411272319,
+      6.049913678850444,
+      5.829053606305806,
+      6.575644356863832,
+      5.808083670479911,
+      5.9849112374441935,
+      5.896759033203132,
+      6.183057512555811,
+      5.824236188616069,
+      6.2848118373326045,
+      6.5287126813616085,
+      6.33656093052454,
+      6.227678571428554,
+      6.104038783482135,
+      6.877201625279021
+    ],
+    "tabulated": [
+      3.200400216238836,
+      3.2012285505022313,
+      3.243691580636157,
+      3.1718226841517816,
+      3.1478009905133963,
+      3.0054582868303568,
+      3.2551792689732144,
+      2.9650660923549013,
+      3.112269810267859,
+      2.9976327078683096,
+      3.4806169782366316,
+      2.8999546595982304,
+      3.2494245256696375,
+      2.9831368582589306,
+      3.3721269880022295
+    ]
+  },
+  "median": {
+    "compiled": 6.104038783482135,
+    "tabulated": 3.1718226841517816
+  },
+  "checksum": 2191799926
+}

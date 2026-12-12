@@ -1,0 +1,12 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Commit 6caaee842e9495688c1567e78c0e68dbb96942aa
+SHA-256 945edec0d18bee217077eb71036f7c568eea6c566a16979023acaa753da430b1  SparseBound.lean
+
+$ lean -DwarningAsError=true SparseBound.lean
+'SparseBound.difference_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseBound.convolution_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseBound.sparse_inverse_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseBound.pair_pulses_determine_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseBound.physical_sparse_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Exit 0. All five public theorem declarations checked.

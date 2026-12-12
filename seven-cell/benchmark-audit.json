@@ -1,0 +1,81 @@
+{
+  "run_date_client": "2026-12-12",
+  "method": "Independent rerun in a temporary working directory. Timing samples describe this host at the time of the run; host contention, affinity, memory hierarchy and clock rate uncontrolled.",
+  "sha256": {
+    "seven_cell_raid.py": "fdddb2f6b5bcc517c9af0843a2df5c2603b42c3d737f452d10e94e21b11cbc7d",
+    "seven_cell_raid_results.json": "aafc5fef8155059d36c69d09afc6f384bf816a5bb87389bcdabea1df6148e8dd",
+    "seven_cell_rebuild.js": "6d6ed23c341feaa652d3163c594bd99e80a46e9e2735acd7b34502d2a15470b9",
+    "seven_cell_rebuild_results.json": "45717da17f0584d479777efa1b517dd1d432868a0e7a9b9a17f091e95e6e23c9",
+    "seven_cell_triple.js": "e8ed41af9f238b17d13cb18f2230da069662e739fc3cc52974c019bcee24dc1a",
+    "seven_cell_triple_results.json": "c0edb1f108dab9f20220b01a08280c5f91ecc3962338d003df965a6202d034bd"
+  },
+  "deterministic": {
+    "seven_cell_triple_results.json": {
+      "matches_all_archived_fields": true
+    },
+    "seven_cell_raid_results.json": {
+      "matches_all_archived_fields": true
+    }
+  },
+  "runtime": {
+    "fixed_fields": {
+      "node": "v24.13.0",
+      "cpu": "Intel(R) Core(TM) Ultra 7 155U",
+      "os": "win32 10.0.26300",
+      "seed": 2654445901,
+      "stripes_per_pattern": 32768,
+      "erasure_patterns": 35,
+      "verified_rebuilds_per_method": 1146880,
+      "direct_table_bytes_per_pattern": 1024,
+      "rounds": 15,
+      "batches_per_round": 4,
+      "checksum": 2191799926
+    },
+    "replication_medians_ns": {
+      "compiled": 6.783905029296855,
+      "tabulated": 3.378971644810257
+    },
+    "replication_samples_ns": {
+      "compiled": [
+        6.601388113839284,
+        7.899867466517852,
+        6.570630754743303,
+        6.888885498046871,
+        6.842891148158474,
+        6.303580147879464,
+        7.592729840959807,
+        6.702968052455357,
+        6.943686349051357,
+        6.926291329520087,
+        6.733158656529023,
+        7.816837855747751,
+        6.507655552455366,
+        6.356353759765623,
+        6.783905029296855
+      ],
+      "tabulated": [
+        3.337729317801335,
+        3.2754734584263376,
+        3.7319728306361593,
+        3.387254987444188,
+        3.393162318638401,
+        3.29110281808036,
+        3.24196951729909,
+        3.0798993791852665,
+        3.80198887416294,
+        3.302089146205365,
+        3.4821210588727864,
+        3.8515581403459733,
+        3.338143484933039,
+        3.4121486118861486,
+        3.378971644810257
+      ]
+    },
+    "original_medians_ns": {
+      "compiled": 6.104038783482135,
+      "tabulated": 3.1718226841517816
+    },
+    "original_over_lookup": 1.9244577617725487,
+    "replication_over_lookup": 2.0076833256994666
+  }
+}

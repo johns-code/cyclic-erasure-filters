@@ -1,0 +1,1204 @@
+{
+  "measured": "two-input word XOR gate count and dependency depth from three syndromes to three reconstructed columns; no hardware timing",
+  "sharedSyndromeConstruction": "For each of 3 syndrome columns, XOR the four surviving columns after fixed rotations. A straightforward shared front-end uses 63 word XORs and can have depth two.",
+  "code": "Seven columns, four data plus three parity. Each column has six free lanes and a seventh parity lane. Checks sum_j z^(kj) Cj=0 for k=0,1,2.",
+  "reference": "https://www.mdpi.com/1099-4300/24/10/1499",
+  "seed": "0xbc197ea5",
+  "payloadBasisCases": 24,
+  "random32BitParallelStripes": 32,
+  "testedMissingTriples": 35,
+  "fullRepairChecksPerMethod": 1960,
+  "literalPhysicalFourBitBasisChecks": 2520,
+  "twoTap": 84,
+  "threeTap": 21,
+  "denominatorOnlyAll105": {
+    "twoUnfusedDivisionsEach": 1680,
+    "twoUnfusedExcept21DuplicatePowersMerged": 1512,
+    "fused": 756
+  },
+  "conventionalOrbitSchedulesIdenticalForAllPatterns": true,
+  "costs": {
+    "elimination": {
+      "gates": {
+        "min": 66,
+        "max": 66,
+        "total": 2310
+      },
+      "depth": {
+        "min": 12,
+        "max": 13,
+        "total": 432
+      }
+    },
+    "orbit": {
+      "gates": {
+        "min": 56,
+        "max": 56,
+        "total": 1960
+      },
+      "depth": {
+        "min": 5,
+        "max": 5,
+        "total": 175
+      }
+    },
+    "conventional": {
+      "gates": {
+        "min": 56,
+        "max": 56,
+        "total": 1960
+      },
+      "depth": {
+        "min": 5,
+        "max": 5,
+        "total": 175
+      }
+    },
+    "binaryMatrixCSE": {
+      "gates": {
+        "min": 77,
+        "max": 85,
+        "total": 2755
+      },
+      "depth": {
+        "min": 3,
+        "max": 4,
+        "total": 106
+      }
+    },
+    "depthOptimalBalanced": {
+      "gates": {
+        "min": 96,
+        "max": 105,
+        "total": 3555
+      },
+      "depth": {
+        "min": 3,
+        "max": 3,
+        "total": 105
+      }
+    }
+  },
+  "patterns": [
+    {
+      "erased": [
+        0,
+        1,
+        2
+      ],
+      "minimumTapsPerLane": [
+        7
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 13
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 79,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 99,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        0,
+        1,
+        3
+      ],
+      "minimumTapsPerLane": [
+        6
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 12
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 77,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 105,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        0,
+        1,
+        4
+      ],
+      "minimumTapsPerLane": [
+        7
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 12
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 80,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 97,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        0,
+        1,
+        5
+      ],
+      "minimumTapsPerLane": [
+        6
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 12
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 77,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 105,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        0,
+        1,
+        6
+      ],
+      "minimumTapsPerLane": [
+        7
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 12
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 78,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 100,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        0,
+        2,
+        3
+      ],
+      "minimumTapsPerLane": [
+        6
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 12
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 77,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 105,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        0,
+        2,
+        4
+      ],
+      "minimumTapsPerLane": [
+        7
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 13
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 80,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 102,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        0,
+        2,
+        5
+      ],
+      "minimumTapsPerLane": [
+        7
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 12
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 78,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 102,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        0,
+        2,
+        6
+      ],
+      "minimumTapsPerLane": [
+        6
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 12
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 77,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 105,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        0,
+        3,
+        4
+      ],
+      "minimumTapsPerLane": [
+        7
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 12
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 79,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 97,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        0,
+        3,
+        5
+      ],
+      "minimumTapsPerLane": [
+        7
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 12
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 79,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 101,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        0,
+        3,
+        6
+      ],
+      "minimumTapsPerLane": [
+        7
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 13
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 79,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 97,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        0,
+        4,
+        5
+      ],
+      "minimumTapsPerLane": [
+        6
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 12
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 77,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 105,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        0,
+        4,
+        6
+      ],
+      "minimumTapsPerLane": [
+        6
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 12
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 77,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 105,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        0,
+        5,
+        6
+      ],
+      "minimumTapsPerLane": [
+        7
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 12
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 80,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 101,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        1,
+        2,
+        3
+      ],
+      "minimumTapsPerLane": [
+        7
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 13
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 79,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 98,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        1,
+        2,
+        4
+      ],
+      "minimumTapsPerLane": [
+        6
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 13
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 77,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 105,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        1,
+        2,
+        5
+      ],
+      "minimumTapsPerLane": [
+        7
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 13
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 79,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 96,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        1,
+        2,
+        6
+      ],
+      "minimumTapsPerLane": [
+        6
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 13
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 77,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 105,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        1,
+        3,
+        4
+      ],
+      "minimumTapsPerLane": [
+        6
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 13
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 77,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 105,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        1,
+        3,
+        5
+      ],
+      "minimumTapsPerLane": [
+        7
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 12
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 79,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 101,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        1,
+        3,
+        6
+      ],
+      "minimumTapsPerLane": [
+        7
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 12
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 84,
+          "depth": 4
+        },
+        "depthOptimalBalanced": {
+          "gates": 102,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        1,
+        4,
+        5
+      ],
+      "minimumTapsPerLane": [
+        7
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 12
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 85,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 97,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        1,
+        4,
+        6
+      ],
+      "minimumTapsPerLane": [
+        7
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 13
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 80,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 101,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        1,
+        5,
+        6
+      ],
+      "minimumTapsPerLane": [
+        6
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 12
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 77,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 105,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        2,
+        3,
+        4
+      ],
+      "minimumTapsPerLane": [
+        7
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 12
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 79,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 99,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        2,
+        3,
+        5
+      ],
+      "minimumTapsPerLane": [
+        6
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 12
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 77,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 105,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        2,
+        3,
+        6
+      ],
+      "minimumTapsPerLane": [
+        7
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 12
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 79,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 96,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        2,
+        4,
+        5
+      ],
+      "minimumTapsPerLane": [
+        6
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 13
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 77,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 105,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        2,
+        4,
+        6
+      ],
+      "minimumTapsPerLane": [
+        7
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 13
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 79,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 101,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        2,
+        5,
+        6
+      ],
+      "minimumTapsPerLane": [
+        7
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 13
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 82,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 97,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        3,
+        4,
+        5
+      ],
+      "minimumTapsPerLane": [
+        7
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 12
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 80,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 100,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        3,
+        4,
+        6
+      ],
+      "minimumTapsPerLane": [
+        6
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 12
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 77,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 105,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        3,
+        5,
+        6
+      ],
+      "minimumTapsPerLane": [
+        6
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 12
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 77,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 105,
+          "depth": 3
+        }
+      }
+    },
+    {
+      "erased": [
+        4,
+        5,
+        6
+      ],
+      "minimumTapsPerLane": [
+        7
+      ],
+      "circuits": {
+        "elimination": {
+          "gates": 66,
+          "depth": 12
+        },
+        "orbit": {
+          "gates": 56,
+          "depth": 5
+        },
+        "conventional": {
+          "gates": 56,
+          "depth": 5
+        },
+        "binaryMatrixCSE": {
+          "gates": 80,
+          "depth": 3
+        },
+        "depthOptimalBalanced": {
+          "gates": 101,
+          "depth": 3
+        }
+      }
+    }
+  ]
+}
